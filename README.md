@@ -5,4 +5,4 @@
 #### <p align="center"> Tic-Tac-Toe made for the web using HTML, CSS and JavaScript. </p>
 
 # Click The Link
-   * https://qtimos.github.io/webTicTacToe/
+   * https://qtimos.github.io/web-tic-tac-toe/
